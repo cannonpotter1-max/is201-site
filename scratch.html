@@ -1,0 +1,121 @@
+<!-- Cannon Potter | IS 201 | Prof Dalton | FROM-SCRATCH PAGE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why I Love Basketball | Cannon Potter</title>
+
+  <!-- REQUIRED: link to my own hand-written stylesheet -->
+  <link rel="stylesheet" href="css/scratch.css">
+
+  <!-- Tableau Embedding API (makes the graph live + interactive) -->
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+
+<!-- id="top" is the target for the "back to top" on-page anchor -->
+<body id="top">
+
+  <!-- DIV #1: page wrapper -->
+  <div class="page">
+
+    <!-- DIV #2: banner -->
+    <div class="banner">
+      <h1>Why I Love Basketball</h1>
+      <p>A from-scratch page about my favorite game.</p>
+    </div>
+
+    <!-- ON-PAGE ANCHORS: these jump to sections lower on the page -->
+    <div class="jump">
+      <a href="#story">My Story</a>
+      <a href="#video">Inspiration</a>
+      <a href="#data">The Data</a>
+      <a href="#play">Play My Game</a>
+    </div>
+
+    <!-- DIV #3: intro card with a NON-BOOTSTRAP image (my own SVG) -->
+    <div class="card" id="story">
+      <h2>My Story</h2>
+      <div class="split">
+        <img src="img/hoops.svg" alt="Basketball going into a hoop">
+        <div class="text">
+          <p>Basketball has taught me more about discipline, teamwork, and grit than almost anything else. I played shooting guard and earned All-CIF First Team honors, but what I really took away was a competitive mindset I carry into everything I do.</p>
+          <p>Here's what the game gives me, ranked by what matters most:</p>
+
+          <!-- REQUIRED: an unordered list embedded inside an ordered list -->
+          <ol>
+            <li>Mindset
+              <ul>
+                <li>Stay calm under pressure</li>
+                <li>Compete every possession</li>
+              </ul>
+            </li>
+            <li>Skills
+              <ul>
+                <li>Quick decision making</li>
+                <li>Communication on the floor</li>
+              </ul>
+            </li>
+            <li>Relationships
+              <ul>
+                <li>Trust your teammates</li>
+                <li>Lead by example</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIV: embedded YouTube video -->
+    <div class="card" id="video">
+      <h2>The Speech That Sticks With Me</h2>
+      <p>Different arena, same lesson: find what you love and outwork everyone at it. This one fires me up before a game and before a hard week of school.</p>
+      <div class="frame">
+        <!-- REQUIRED: embedded YouTube video -->
+        <iframe height="420"
+                src="https://www.youtube.com/embed/UF8uR6Z6KLc"
+                title="Steve Jobs Stanford Commencement Address"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- LIVE INTERACTIVE TABLEAU GRAPH -->
+    <div class="card" id="data">
+      <h2>The Game, by the Numbers</h2>
+      <p>I love the analytics side of basketball too. This interactive Tableau map shows the most-followed NBA team across the U.S. and Canada. Hover, click, and filter it &mdash; it's live, not a screenshot.</p>
+      <div class="frame">
+        <!-- REQUIRED: live, interactive embedded Tableau viz.
+             If this ever fails to load online, swap the src for the official
+             Tableau sample, which is always available:
+             src="https://public.tableau.com/views/Superstore_24/Overview" -->
+        <tableau-viz id="tableauViz"
+                     src="https://public.tableau.com/views/NBAFollowerMap/NBAMap"
+                     width="100%" height="560"
+                     toolbar="bottom" hide-tabs>
+        </tableau-viz>
+      </div>
+    </div>
+
+    <!-- LINK TO THE WEB APP -->
+    <div class="card" id="play">
+      <h2>Take a Shot</h2>
+      <p>I built a small basketball shooting game with AI help. Time your power, sink the shot, and chase a high score.</p>
+      <a class="app-btn" href="app.html">Play Buckets &rarr;</a>
+    </div>
+
+    <!-- NAVIGATION BACK TO PROFESSIONAL PAGES + back-to-top anchor -->
+    <div class="foot">
+      <p>
+        Back to my professional site:
+        <a href="index.html">Home</a> &middot;
+        <a href="resume.html">Résumé</a> &middot;
+        <a href="aboutme.html">About Me</a>
+      </p>
+      <p><a href="#top">&uarr; Back to top</a></p>
+    </div>
+
+  </div>
+</body>
+</html>

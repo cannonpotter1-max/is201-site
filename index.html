@@ -1,0 +1,107 @@
+<!-- Cannon Potter | IS 201 | Prof Dalton -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cannon Potter | Home</title>
+  <style>
+    :root{
+      --navy:#1d3557;
+      --navy-2:#274c77;
+      --gold:#c9a227;
+      --ink:#1c2530;
+      --paper:#ffffff;
+    }
+    *{box-sizing:border-box;}
+    body{
+      margin:0;
+      font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;
+      color:var(--ink);
+      line-height:1.6;
+      background:linear-gradient(135deg,#eef2f7 0%,#dde6f1 100%);
+      min-height:100vh;
+    }
+    header{
+      background:var(--navy);
+      color:#fff;
+    }
+    nav{
+      max-width:960px;margin:0 auto;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:16px 24px;flex-wrap:wrap;gap:10px;
+    }
+    nav .brand{font-family:Georgia,serif;font-size:20px;font-weight:bold;letter-spacing:.3px;}
+    nav .links a{
+      color:#dbe4f0;text-decoration:none;font-size:15px;margin-left:22px;
+      padding-bottom:3px;border-bottom:2px solid transparent;transition:.15s;
+    }
+    nav .links a:hover{color:#fff;border-bottom-color:var(--gold);}
+    nav .links a.active{color:#fff;border-bottom-color:var(--gold);}
+    .wrap{max-width:960px;margin:0 auto;padding:40px 24px;}
+    .hero{
+      background:var(--paper);border-radius:14px;padding:48px 40px;
+      box-shadow:0 10px 30px rgba(29,53,87,.12);
+      border-top:5px solid var(--gold);
+    }
+    .hero h1{font-family:Georgia,serif;color:var(--navy);font-size:40px;margin:0 0 6px;}
+    .hero .tag{color:var(--navy-2);font-size:18px;font-weight:600;margin-bottom:18px;}
+    .hero p{max-width:640px;color:#3a4a5c;}
+    .btn-row{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap;}
+    .btn{
+      display:inline-block;text-decoration:none;font-weight:600;font-size:15px;
+      padding:11px 22px;border-radius:8px;transition:.15s;
+    }
+    .btn-primary{background:var(--navy);color:#fff;}
+    .btn-primary:hover{background:var(--navy-2);}
+    .btn-ghost{background:transparent;color:var(--navy);border:2px solid var(--navy);}
+    .btn-ghost:hover{background:var(--navy);color:#fff;}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px;}
+    .card{background:var(--paper);border-radius:12px;padding:24px;box-shadow:0 6px 18px rgba(29,53,87,.08);}
+    .card h3{color:var(--navy);margin:0 0 8px;font-family:Georgia,serif;}
+    .card p{margin:0;color:#475565;font-size:15px;}
+    footer{text-align:center;color:#6a7888;font-size:13px;padding:30px 16px;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <span class="brand">Cannon&nbsp;Potter</span>
+      <span class="links">
+        <a href="index.html" class="active">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="aboutme.html">About Me</a>
+      </span>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <section class="hero">
+      <h1>Hi, I'm Cannon.</h1>
+      <div class="tag">Strategic Management student at Brigham Young University</div>
+      <p>I'm focused on leadership, clear communication, and building things that work. This site is a quick look at who I am, what I've done, and where I'm headed. Take a look around.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="resume.html">View my résumé</a>
+        <a class="btn btn-ghost" href="aboutme.html">About me</a>
+      </div>
+    </section>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Education</h3>
+        <p>B.S. in Strategic Management at BYU, with coursework in information systems, finance, and economics.</p>
+      </div>
+      <div class="card">
+        <h3>Experience</h3>
+        <p>Service representative at UCCU and two years of full-time service as a missionary.</p>
+      </div>
+      <div class="card">
+        <h3>Strengths</h3>
+        <p>Leadership, communication, and a competitive drive carried over from years of basketball.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>Built for IS 201 &middot; Brigham Young University</footer>
+</body>
+</html>

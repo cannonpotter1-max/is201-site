@@ -1,0 +1,83 @@
+<!-- Cannon Potter | IS 201 | Prof Dalton -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cannon Potter | About Me</title>
+  <style>
+    :root{--navy:#1d3557;--navy-2:#274c77;--gold:#c9a227;--ink:#1c2530;}
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);line-height:1.6;
+         background:linear-gradient(135deg,#eef2f7 0%,#dde6f1 100%);min-height:100vh;}
+    header{background:var(--navy);color:#fff;}
+    nav{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+        padding:16px 24px;flex-wrap:wrap;gap:10px;}
+    nav .brand{font-family:Georgia,serif;font-size:20px;font-weight:bold;}
+    nav .links a{color:#dbe4f0;text-decoration:none;font-size:15px;margin-left:22px;
+                 padding-bottom:3px;border-bottom:2px solid transparent;transition:.15s;}
+    nav .links a:hover{color:#fff;border-bottom-color:var(--gold);}
+    nav .links a.active{color:#fff;border-bottom-color:var(--gold);}
+    .wrap{max-width:900px;margin:0 auto;padding:40px 24px;}
+    .card{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(29,53,87,.12);
+          padding:36px 40px;border-top:5px solid var(--gold);}
+    h1{font-family:Georgia,serif;color:var(--navy);font-size:32px;margin:0 0 18px;}
+    h2{font-family:Georgia,serif;color:var(--navy);font-size:20px;margin:26px 0 10px;}
+    .row{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;}
+    .row img{width:260px;height:auto;border-radius:12px;box-shadow:0 6px 16px rgba(29,53,87,.18);}
+    .row .bio{flex:1;min-width:240px;color:#3a4a5c;}
+    ol{padding-left:22px;}
+    ul{padding-left:22px;margin:4px 0;}
+    li{margin-bottom:3px;}
+    .top-link{display:inline-block;margin-top:18px;color:var(--navy-2);text-decoration:none;font-size:14px;}
+    .top-link:hover{text-decoration:underline;}
+  </style>
+</head>
+<body id="top">
+  <header>
+    <nav>
+      <span class="brand">Cannon&nbsp;Potter</span>
+      <span class="links">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Résumé</a>
+        <a href="aboutme.html" class="active">About Me</a>
+      </span>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <h1>About Me</h1>
+      <div class="row">
+        <!-- Cannon's basketball photo -->
+        <img src="img/me.png" alt="Cannon Potter dunking for Orange Lutheran basketball">
+        <div class="bio">
+          <p>My name is Cannon Potter, and I'm a Strategic Management student at BYU. I care about leadership and communication, and I'm driven to help any team I'm part of succeed. Outside of school I'm into sports and music, and I'm grateful for my girlfriend who keeps me grounded.</p>
+        </div>
+      </div>
+
+      <h2>A few things about me</h2>
+      <ol>
+        <li>Basketball
+          <ul>
+            <li>Position: Shooting Guard</li>
+            <li>Honor: All-CIF First Team</li>
+          </ul>
+        </li>
+        <li>Music
+          <ul>
+            <li>Always have something playing while I work</li>
+          </ul>
+        </li>
+        <li>Goals
+          <ul>
+            <li>Lead teams and build a career in strategy</li>
+          </ul>
+        </li>
+      </ol>
+
+      <a class="top-link" href="#top">&uarr; Back to top</a>
+    </div>
+  </div>
+</body>
+</html>
